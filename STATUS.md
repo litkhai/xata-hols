@@ -44,4 +44,6 @@ Change a row only together with a re-run.
 
 **Upstream 2026-10-30:** Findings 1 and 2 reported as [xataio/xata#16](https://github.com/xataio/xata/issues/16) (branch NetworkPolicy egress) and [xataio/xata#17](https://github.com/xataio/xata/issues/17) (project lock, short CLI retry). Both open, no reply yet.
 
+**Scope of what comes next** (owner, 2026-10-30): the open-source platform on a local cluster only — timing copy-on-write storage, branching under write load, reporting problems to xataio/xata.
+
 Tracked as issues — [all open](https://github.com/litkhai/xata-hols/issues).
